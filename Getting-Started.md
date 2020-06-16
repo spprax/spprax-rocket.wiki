@@ -15,4 +15,6 @@ Type `git clone https://github.com/Ray-F/spprax-rocket.git SppraxRocket` to crea
 Navigate to directory folder in (2) and type `yarn run install`. This will install required dependencies into both server and client folders.
 
 
+### 4) Beginning development
+
 To start the development environment, type `yarn run start` in the root directory folder.

@@ -1,6 +1,4 @@
-Welcome to the spprax-rocket wiki!
-
-This section will cover how to get started with the project.
+This section will cover how to get started with the project (from near scratch).
 
 
 ### 1) Installing Node and Yarn package manager
